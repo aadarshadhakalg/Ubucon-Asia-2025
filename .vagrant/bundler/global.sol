@@ -1,0 +1,1 @@
+{"dependencies":[["log4r",[">= 0"]],["concurrent-ruby",["~> 1.0"]],["i18n",[">= 0"]],["micromachine",[">= 2","< 4"]],["vagrant-vbguest",["= 0.32.1"]]],"checksum":"ff02cd656cc58b48de83f41e7af6d63eddef4a51ff9c637fb5cb664b019b7058","vagrant_version":"2.4.8"}

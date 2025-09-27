@@ -1,0 +1,159 @@
+# Presenterm Configuration for USG Presentation
+# Author: Aadarsha Dhakal
+
+# General options
+options:
+  implicit_slide_ends: false
+  end_slide_shorthand: false
+  command_prefix: "<!--"
+  incremental_lists: false
+
+# Theme configuration
+theme:
+  override:
+    # Default colors and styling
+    default:
+      colors:
+        foreground: "rgb(220, 220, 220)"
+        background: "rgb(30, 30, 30)"
+      alignment: left
+      margin:
+        percent: 8
+
+    # Introduction slide styling
+    intro_slide:
+      title:
+        colors:
+          foreground: "rgb(100, 200, 255)"
+        alignment: center
+      subtitle:
+        colors:
+          foreground: "rgb(150, 150, 150)"
+        alignment: center
+      author:
+        colors:
+          foreground: "rgb(255, 165, 0)"
+        alignment: center
+        positioning: below_title
+      footer: true
+
+    # Slide title styling (setext headers)
+    slide_title:
+      colors:
+        foreground: "rgb(100, 200, 255)"
+      alignment: center
+      padding_top: 1
+      padding_bottom: 2
+      separator: true
+
+    # Code block styling
+    code:
+      colors:
+        foreground: "rgb(220, 220, 220)"
+        background: "rgb(40, 40, 40)"
+      alignment: left
+      padding:
+        horizontal: 2
+        vertical: 1
+
+    # List styling
+    list:
+      colors:
+        foreground: "rgb(220, 220, 220)"
+      margin:
+        top: 1
+        bottom: 1
+
+    # Footer configuration
+    footer:
+      style: template
+      colors:
+        foreground: "rgb(180, 180, 180)"
+        background: "rgb(25, 25, 25)"
+      left: "🔒 **Ubuntu Security Guide**"
+      center: "_Automating Security with USG_"
+      right: "**{current_slide}** / {total_slides} | **Aadarsha Dhakal**"
+      height: 3
+
+    # Headings styling
+    headings:
+      h1:
+        colors:
+          foreground: "rgb(100, 200, 255)"
+        prefix: "█ "
+      h2:
+        colors:
+          foreground: "rgb(150, 200, 100)"
+        prefix: "▓ "
+      h3:
+        colors:
+          foreground: "rgb(255, 200, 100)"
+        prefix: "▒ "
+
+    # Block quote styling
+    block_quote:
+      colors:
+        foreground: "rgb(200, 200, 150)"
+        background: "rgb(35, 35, 25)"
+      prefix: "│ "
+
+    # Text emphasis styling
+    emphasis:
+      bold:
+        colors:
+          foreground: "rgb(255, 255, 100)"
+      italic:
+        colors:
+          foreground: "rgb(200, 255, 200)"
+      strikethrough:
+        colors:
+          foreground: "rgb(150, 150, 150)"
+      inline_code:
+        colors:
+          foreground: "rgb(255, 180, 180)"
+          background: "rgb(45, 35, 35)"
+
+    # Color palette for custom classes
+    palette:
+      classes:
+        security:
+          foreground: "rgb(255, 100, 100)"
+          background: "rgb(50, 25, 25)"
+        success:
+          foreground: "rgb(100, 255, 100)"
+          background: "rgb(25, 50, 25)"
+        warning:
+          foreground: "rgb(255, 200, 100)"
+          background: "rgb(50, 40, 25)"
+        info:
+          foreground: "rgb(100, 200, 255)"
+          background: "rgb(25, 35, 50)"
+
+# Key bindings
+bindings:
+  # Navigation
+  next_slide: ["space", "right", "j", "down"]
+  previous_slide: ["left", "k", "up", "backspace"]
+  first_slide: ["home", "g"]
+  last_slide: ["end", "G"]
+
+  # Presentation controls
+  quit: ["q", "esc"]
+  reload: ["r"]
+
+  # Code execution
+  execute_code: ["e", "enter"]
+
+# Export settings
+exports:
+  pdf:
+    # PDF export settings
+    theme: "dark"
+    code_theme: "monokai"
+
+# Snippet execution settings
+snippets:
+  # Code execution configuration
+  timeout: 30
+  capture_stdout: true
+  capture_stderr: true
